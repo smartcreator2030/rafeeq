@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafeeq Support & Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Amiri:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, devotional, trustworthy: an app's help and privacy page
+   IDEA the opening spread of a mushaf: green field, gold geometric border, plain text pages after it
+   PICTURE a full-width green band tiled with a gold eight-point star lattice, the app name set on a cream cartouche
+   COLOUR Rafeeq green #0E5E47 ground, gold #C9A14A ornament, cream #FAF7F0 pages; night uses the app's #0E1512
+   TYPE Amiri for the name, IBM Plex Sans Arabic for Arabic text, Inter for English
+   LAYOUT band across the top with name and two jump links; then support and privacy, Arabic first, English after, one reading column */
+:root{color-scheme:light dark;--bg:light-dark(#FAF7F0,#0E1512);--card:light-dark(#FFFFFF,#16201C);--ink:light-dark(#16201B,#EFEBE0);--muted:light-dark(#59625C,#A7B0A9);--green:#0E5E47;--gold:#C9A14A;--rule:light-dark(#E4DDCD,#25312C);--link:light-dark(#0E5E47,#7FD1B2)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic","Geeza Pro",Tahoma,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+.hero{position:relative;background:var(--green);color:#FAF7F0;overflow:hidden}
+.hero svg.lattice{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;max-width:880px;margin:0 auto;padding:clamp(40px,7vw,84px) max(5vw,16px);display:grid;gap:22px;justify-items:center;text-align:center}
+.cart{background:#FAF7F0;color:#0E5E47;border:2px solid var(--gold);outline:6px solid rgba(250,247,240,.18);border-radius:999px;padding:14px clamp(22px,5vw,48px)}
+.cart h1{margin:0;font:700 clamp(34px,6vw,52px)/1.1 Amiri,"IBM Plex Sans Arabic",serif;letter-spacing:0}
+.cart p{margin:2px 0 0;font:600 15px/1.4 Inter,sans-serif;color:#59625C;direction:ltr}
+.jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:rgba(250,247,240,.12);border:1px solid rgba(201,161,74,.7);color:#FAF7F0;text-decoration:none;font-weight:600}
+.jump a:hover,.jump a:focus-visible{background:rgba(250,247,240,.22)}
+.jump a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+main{max-width:880px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) 24px}
+section{margin-bottom:clamp(40px,6vw,64px)}
+h2{font:700 clamp(28px,4vw,36px)/1.2 "IBM Plex Sans Arabic",sans-serif;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 22px}
+.contact{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;background:var(--card);border:1px solid var(--rule);border-inline-start:4px solid var(--gold);border-radius:14px;padding:18px 20px;margin-bottom:24px}
+.contact b{display:block}
+.contact .mail{font:600 17px/1.4 Inter,sans-serif;direction:ltr;overflow-wrap:anywhere}
+.faq details{border-top:1px solid var(--rule);padding:4px 0}
+.faq details:last-child{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font:700 24px/1 Inter,sans-serif;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+.faq p{margin:0 0 14px;color:var(--ink)}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:0 0 26px}
+.short div{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+.short b{display:block;color:var(--green);margin-bottom:2px}
+:root[data-theme=dark] .short b{color:#7FD1B2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .short b{color:#7FD1B2}}
+.short span{color:var(--muted);font-size:15px}
+.pol h3{font-size:19px;margin:22px 0 4px}
+.pol p{margin:0}
+.meta{color:var(--muted);font-size:15px;margin:0 0 18px}
+.divider{display:flex;align-items:center;gap:14px;margin:8px 0 clamp(36px,5vw,56px);color:var(--gold)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--rule)}
+.en{direction:ltr;text-align:left;font-family:Inter,system-ui,sans-serif;font-size:16.5px;line-height:1.65}
+.en h2,.en h3{font-family:Inter,system-ui,sans-serif;letter-spacing:-.01em}
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:14px;text-align:center;padding:22px 16px 34px}
+@media(max-width:600px){body{font-size:16px}.contact{padding:16px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="lattice" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <pattern id="star" width="64" height="64" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#C9A14A" stroke-width="1.2" opacity=".55">
+          <rect x="18" y="18" width="28" height="28"/>
+          <rect x="18" y="18" width="28" height="28" transform="rotate(45 32 32)"/>
+          <circle cx="32" cy="32" r="6"/>
+          <path d="M0 0L18 18M64 0L46 18M0 64L18 46M64 64L46 46"/>
+        </g>
+      </pattern>
+      <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+        <stop offset="0" stop-color="#0E5E47" stop-opacity=".95"/>
+        <stop offset="1" stop-color="#0E5E47" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#star)"/>
+    <rect width="100%" height="100%" fill="url(#glow)"/>
+  </svg>
+  <div class="in">
+    <div class="cart"><h1>رفيق القرآن</h1><p>Rafeeq · Quran Hifz Companion</p></div>
+    <nav class="jump" aria-label="روابط الصفحة">
+      <a href="#support">الدعم · Support</a>
+      <a href="#privacy">سياسة الخصوصية · Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="support">
+    <h2>الدعم</h2>
+    <p class="lead">نسعد بأسئلتك واقتراحاتك وبلاغات الأعطال، ونرد عادةً خلال أيام قليلة.</p>
+    <div class="contact">
+      <div><b>راسلنا</b><span class="mail"><a href="mailto:smart.creator.2030@gmail.com">smart.creator.2030@gmail.com</a></span></div>
+    </div>
+    <div class="faq">
+      <details open><summary>هل أحتاج إلى حساب لاستخدام التطبيق؟</summary><p>لا. يعمل رفيق كاملًا بدون تسجيل دخول. تسجيل الدخول عبر Apple أو Google اختياري، ويفيد إن أراد أكثر من شخص استخدام الجهاز نفسه بخطط منفصلة.</p></details>
+      <details><summary>فاتني ورد، ماذا يحدث؟</summary><p>لا بأس. يُعاد توزيع ما تبقّى على الأيام القادمة، ويبقى كل ما حفظته محسوبًا.</p></details>
+      <details><summary>كيف أستمع إلى التلاوة بدون إنترنت؟</summary><p>نزّل تلاوة القارئ الذي تفضّله من: الإعدادات ‹ القارئ، ثم تعمل التلاوات المحمّلة بدون اتصال. ويمكنك حذفها من: الإعدادات ‹ القارئ ‹ التلاوات المحمّلة.</p></details>
+      <details><summary>التذكيرات لا تصلني</summary><p>تأكد من السماح بالإشعارات لتطبيق رفيق في إعدادات iPhone، ثم اضبط أوقات التذكير من: الإعدادات ‹ التذكيرات داخل التطبيق.</p></details>
+      <details><summary>كيف أحذف بياناتي؟</summary><p>لحذف بيانات حساب: الإعدادات ‹ الحساب ‹ حذف بيانات هذا الحساب من الجهاز. لحذف خطة أو إعادة ضبطها: الإعدادات ‹ خططي. حذف التطبيق يزيل كل بياناته من جهازك.</p></details>
+    </div>
+  </section>
+
+  <section id="privacy" class="pol">
+    <h2>سياسة الخصوصية</h2>
+    <p class="meta">آخر تحديث: ٣٠ نوفمبر ٢٠٢٦ · تطبيق رفيق</p>
+    <div class="short">
+      <div><b>بياناتك على جهازك فقط</b><span>خططك وتقدّمك ومراجعاتك لا تُرسل إلى أي خادم.</span></div>
+      <div><b>تسجيل الدخول اختياري</b><span>يُستخدم فقط لفصل خطط أكثر من شخص على الجهاز نفسه.</span></div>
+      <div><b>لا إعلانات ولا تتبّع</b><span>لا نبيع بياناتك ولا نشاركها، ولا نتتبّعك بين التطبيقات.</span></div>
+      <div><b>أنت تتحكم في الحذف</b><span>احذف بيانات أي حساب من الإعدادات، أو احذف التطبيق لإزالة كل شيء.</span></div>
+    </div>
+    <h3>١. ما المعلومات التي يتعامل معها التطبيق؟</h3>
+    <p>خطط الحفظ والقراءة التي تنشئها، والأوراد المكتملة والفائتة، وتقييمات المراجعة ونتائج الاختبارات، والعلامات وموضع القراءة في المصحف، والتلاوات التي تحمّلها، وإعداداتك مثل القارئ وحجم الخط ولون الصفحة والتذكيرات. إذا سجّلت الدخول: معرّف الحساب والاسم والبريد الإلكتروني والصورة الشخصية إن وُجدت.</p>
+    <h3>٢. أين تُحفظ بياناتك؟</h3>
+    <p>على جهازك فقط، داخل مساحة التطبيق المحمية بنظام iOS. لا نملك خوادم تحفظ بياناتك، ولا توجد مزامنة سحابية. لكل حساب مسجّل مساحة مستقلة لا يراها حساب آخر.</p>
+    <h3>٣. تسجيل الدخول عبر Apple أو Google</h3>
+    <p>عند اختيارك تسجيل الدخول، تتم العملية عبر Apple أو Google مباشرة، ونستلم منهما المعلومات الأساسية فقط (المعرّف والاسم والبريد والصورة). لا نطلب الوصول إلى Gmail أو Drive أو التقويم أو أي خدمة أخرى. تخضع عملية الدخول نفسها لسياسة خصوصية Apple أو Google.</p>
+    <h3>٤. تلاوات القرّاء</h3>
+    <p>عند تشغيل تلاوة غير محمّلة، يطلب التطبيق الملف الصوتي من خدمة التلاوات التي نعتمد عليها عبر الإنترنت. يرى خادم تلك الخدمة طلبًا عاديًا فيه عنوان الشبكة (IP) فقط، دون أي معلومات عن حسابك أو خطتك. التلاوات التي تحمّلها تُحفظ على جهازك وتعمل بدون إنترنت، ويمكنك حذفها في أي وقت من: الإعدادات ‹ القارئ ‹ التلاوات المحمّلة.</p>
+    <h3>٥. التذكيرات والنسخ الاحتياطية والمشاركة</h3>
+    <p>التذكيرات تُجدول على جهازك ولا تمر عبر أي خادم. ملف النسخة الاحتياطية يُنشأ على جهازك، وأنت من يختار أين يحفظه أو يرسله. مشاركة التطبيق مع غيرك تتم عبر قائمة المشاركة في iOS، ولا نعرف لمن أرسلته.</p>
+    <h3>٦. تقارير الأعطال</h3>
+    <p>إذا فعّلت مشاركة التحليلات في إعدادات iPhone، قد تصلنا من Apple تقارير أعطال مجهولة الهوية تساعدنا على إصلاح المشكلات. يمكنك إيقاف ذلك من إعدادات iPhone في أي وقت.</p>
+    <h3>٧. الأطفال</h3>
+    <p>رفيق مناسب لكل الأعمار، ويمكن استخدامه كاملًا بدون تسجيل دخول. لا نجمع بيانات شخصية من أي مستخدم، ومنهم الأطفال. إن أراد طفل تسجيل الدخول، فليكن بحساب يشرف عليه وليّ أمره.</p>
+    <h3>٨. حذف بياناتك</h3>
+    <p>تسجيل الخروج لا يحذف شيئًا. لحذف بيانات حساب معيّن: الإعدادات ‹ الحساب ‹ حذف بيانات هذا الحساب من الجهاز. لحذف خطة أو إعادة ضبط تقدّمها: الإعدادات ‹ خططي. حذف التطبيق يزيل كل بياناته من جهازك.</p>
+    <h3>٩. التواصل معنا</h3>
+    <p>لأي سؤال عن الخصوصية: <a href="mailto:smart.creator.2030@gmail.com" class="mail">smart.creator.2030@gmail.com</a>. سنحدّث هذه الصفحة وتاريخها عند أي تغيير.</p>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <div class="en" lang="en" dir="ltr">
+    <section id="support-en">
+      <h2>Support</h2>
+      <p class="lead">Questions, suggestions and bug reports are all welcome; we usually reply within a few days.</p>
+      <div class="contact">
+        <div><b>Email us</b><span class="mail"><a href="mailto:smart.creator.2030@gmail.com">smart.creator.2030@gmail.com</a></span></div>
+      </div>
+      <div class="faq">
+        <details><summary>Do I need an account to use the app?</summary><p>No. Rafeeq works fully without signing in. Signing in with Apple or Google is optional and helps when several people share one device, each with their own plan.</p></details>
+        <details><summary>I missed a portion. What happens?</summary><p>No problem: the rest is spread over the coming days, and everything you've memorized stays counted.</p></details>
+        <details><summary>How do I listen offline?</summary><p>Download your preferred reciter from Settings › Reciter; downloaded recitations then play without a connection. Delete them from Settings › Reciter › Downloaded recitations.</p></details>
+        <details><summary>Reminders aren't arriving</summary><p>Make sure notifications are allowed for Rafeeq in iPhone Settings, then set reminder times in the app under Settings › Reminders.</p></details>
+        <details><summary>How do I delete my data?</summary><p>To delete one account's data: Settings › Account › Delete this account's data from this device. To delete or reset a plan: Settings › My plans. Deleting the app removes all its data from your device.</p></details>
+      </div>
+    </section>
+
+    <section id="privacy-en" class="pol">
+      <h2>Privacy policy</h2>
+      <p class="meta">Last updated: 30 November 2026 · Rafeeq app</p>
+      <div class="short">
+        <div><b>Your data stays on your device</b><span>Your plans, progress and reviews are never sent to any server.</span></div>
+        <div><b>Signing in is optional</b><span>It's only used to keep apart the plans of several people on one device.</span></div>
+        <div><b>No ads, no tracking</b><span>We don't sell or share your data, and we don't track you across apps.</span></div>
+        <div><b>You control deletion</b><span>Delete any account's data from Settings, or delete the app to remove everything.</span></div>
+      </div>
+      <h3>1. What information does the app handle?</h3>
+      <p>The memorization and reading plans you create, completed and missed portions, review grades and test results, bookmarks and your reading position in the mushaf, the recitations you download, and your settings such as the reciter, text size, page colour and reminders. If you sign in: the account ID, name, email and profile picture, if any.</p>
+      <h3>2. Where is your data stored?</h3>
+      <p>Only on your device, inside the app's space protected by iOS. We have no servers that store your data, and there is no cloud sync. Each signed-in account has its own space that no other account can see.</p>
+      <h3>3. Signing in with Apple or Google</h3>
+      <p>When you choose to sign in, it happens directly with Apple or Google, and we receive only the basics (ID, name, email and picture). We don't ask for access to Gmail, Drive, Calendar or any other service. Signing in itself is covered by Apple's or Google's privacy policy.</p>
+      <h3>4. Recitations</h3>
+      <p>When you play a recitation that isn't downloaded, the app requests the audio file online from the recitation service we rely on. That service's server sees an ordinary request with your network address (IP) only, with nothing about your account or plan. Recitations you download are kept on your device and work offline; you can delete them at any time from Settings › Reciter › Downloaded recitations.</p>
+      <h3>5. Reminders, backups and sharing</h3>
+      <p>Reminders are scheduled on your device and never pass through a server. The backup file is created on your device, and you choose where to save or send it. Sharing the app with others goes through the iOS share sheet, and we don't know whom you sent it to.</p>
+      <h3>6. Crash reports</h3>
+      <p>If you turned on analytics sharing in iPhone Settings, Apple may send us anonymous crash reports that help us fix problems. You can turn this off in iPhone Settings at any time.</p>
+      <h3>7. Children</h3>
+      <p>Rafeeq suits all ages and can be used fully without signing in. We collect no personal data from any user, children included. If a child wants to sign in, it should be with an account a parent or guardian supervises.</p>
+      <h3>8. Deleting your data</h3>
+      <p>Signing out deletes nothing. To delete one account's data: Settings › Account › Delete this account's data from this device. To delete a plan or reset its progress: Settings › My plans. Deleting the app removes all its data from your device.</p>
+      <h3>9. Contact us</h3>
+      <p>For any privacy question: <a href="mailto:smart.creator.2030@gmail.com">smart.creator.2030@gmail.com</a>. We'll update this page and its date whenever anything changes.</p>
+    </section>
+  </div>
+</main>
+
+<footer>© ٢٠٢٦ رفيق القرآن · Rafeeq</footer>
+</body>
+</html>
