@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafeeq - رفيق القرآن</title>
+<meta name="description" content="خطة يومية لحفظ القرآن وختمه، مع مصحف بالتجويد ومراجعة واختبار">
+<meta name="apple-itunes-app" content="app-id=6843704294">
+<meta property="og:title" content="Rafeeq - رفيق القرآن">
+<meta property="og:description" content="خطة يومية لحفظ القرآن وختمه، مع مصحف بالتجويد ومراجعة واختبار">
+<meta property="og:image" content="https://smartcreator2030.github.io/rafeeq/icon.png">
+<meta property="og:url" content="https://smartcreator2030.github.io/rafeeq/">
+<link rel="canonical" href="https://smartcreator2030.github.io/rafeeq/">
+<meta name="theme-color" content="#0E5E47">
+<link rel="icon" href="icon.png">
+<script>
+  // Store links: the single place they live on this site.
+  var STORES = {
+    ios: "https://apps.apple.com/app/id6843704294",
+    android: "https://play.google.com/store/apps/details?id=com.sofansoft.rafeeq.app",
+    huawei: "" // AppGallery URL, e.g. "https://appgallery.huawei.com/app/C123456789". Empty: Huawei phones go to Google Play.
+  };
+
+  function storeFor(ua, touchPoints) {
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && touchPoints > 1); // iPadOS reports as a Mac
+    if (isIOS) return STORES.ios;
+    if (STORES.huawei && /HUAWEI|HarmonyOS|HONOR/i.test(ua)) return STORES.huawei;
+    if (/Android/i.test(ua)) return STORES.android;
+    return null; // desktop or unknown: show the page
+  }
+
+  // ?stay keeps the page open on a phone (for checking the page itself).
+  if (!/[?&]stay\b/.test(location.search)) {
+    var target = storeFor(navigator.userAgent, navigator.maxTouchPoints || 0);
+    if (target) location.replace(target);
+  }
+</script>
+<style>
+  :root { --ink: #1d2a25; --muted: #5d6b65; --brand: #0E5E47; --gold: #C9A227; --paper: #fbfaf6; --card: #f1eee4; --btn: #0E5E47; --btn-ink: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ece9df; --muted: #a9b2ad; --brand: #6fc3a3; --paper: #101614; --card: #1a2420; --btn: #1f7a5e; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
+    display: flex; flex-direction: column; }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 40px 16px; max-width: 560px; margin: 0 auto; width: 100%; }
+  .icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 8px 24px rgba(14, 94, 71, .25); }
+  h1 { font-size: 30px; margin: 20px 0 4px; color: var(--brand); }
+  .tagline { margin: 0 0 28px; color: var(--muted); }
+  .stores { display: grid; gap: 12px; width: 100%; max-width: 320px; }
+  .stores a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px;
+    border-radius: 14px; background: var(--btn); color: var(--btn-ink); text-decoration: none;
+    font-weight: 600; padding: 10px 16px; }
+  .stores a:hover { filter: brightness(1.1); }
+  .stores a small { display: block; font-weight: 400; font-size: 12px; opacity: .85; line-height: 1.2; }
+  .stores svg { width: 24px; height: 24px; flex: none; fill: currentColor; }
+  .stores a[hidden] { display: none; }
+  footer { text-align: center; padding: 16px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--brand); margin: 0 8px; }
+  .en { display: none; }
+  html[lang="en"] .ar { display: none; }
+  html[lang="en"] .en { display: initial; }
+  .stores a small.en, html[lang="en"] .stores a small.ar { display: none; }
+  html[lang="en"] .stores a small.en { display: block; }
+</style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="icon.png" alt="" width="112" height="112">
+    <h1><span class="ar">رفيق</span><span class="en">Rafeeq</span></h1>
+    <p class="tagline">
+      <span class="ar">خطة يومية لحفظ القرآن وختمه، مع مصحف بالتجويد ومراجعة واختبار</span>
+      <span class="en">A daily plan to memorize and complete the Quran, with tajweed, review and tests</span>
+    </p>
+    <nav class="stores">
+      <a id="ios" href="https://apps.apple.com/app/id6843704294">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.9-.8-3-.8C7 7.2 5.6 8.1 4.8 9.5c-1.7 2.9-.4 7.1 1.2 9.4.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.6-1-2.6-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.2z"/></svg>
+        <span><small class="ar">حمّله من</small><small class="en">Download on the</small>App Store</span>
+      </a>
+      <a id="android" href="https://play.google.com/store/apps/details?id=com.sofansoft.rafeeq.app">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.6 2.6-11.5 6.6 8.9-9.2zm0-2.2L5.5 1.7 17 8.3l-2.6 2.6zm3.9-1.9 3 1.7c.9.5.9 1.3 0 1.8l-3 1.7-2.8-2.6 2.8-2.6z"/></svg>
+        <span><small class="ar">احصل عليه من</small><small class="en">Get it on</small>Google Play</span>
+      </a>
+      <a id="huawei" href="#" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 5a4 4 0 0 0 8 0h-1.6a2.4 2.4 0 0 1-4.8 0H8z"/></svg>
+        <span><small class="ar">اكتشفه في</small><small class="en">Explore it on</small>AppGallery</span>
+      </a>
+    </nav>
+  </main>
+  <footer>
+    <a href="privacy.html" class="ar">سياسة الخصوصية</a><a href="privacy.html#en" class="en">Privacy Policy</a>
+    <a href="#" id="lang" class="ar">English</a><a href="#" id="lang-en" class="en">العربية</a>
+  </footer>
+  <script>
+    if (STORES.huawei) {
+      var h = document.getElementById("huawei");
+      h.href = STORES.huawei;
+      h.hidden = false;
+    }
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    }
+    if (!/^ar\b/i.test(navigator.language || "ar")) setLang("en");
+    document.getElementById("lang").onclick = function (e) { e.preventDefault(); setLang("en"); };
+    document.getElementById("lang-en").onclick = function (e) { e.preventDefault(); setLang("ar"); };
+  </script>
+</body>
+</html>
